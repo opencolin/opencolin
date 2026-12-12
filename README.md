@@ -1,6 +1,6 @@
 # Hi, I'm Colin 👋
 
-📍 **San Francisco** | 🤖 **AI Agents & Web3 Builder** | 🏗️ **Community Architect**
+📍 **San Francisco** | 🤖 **Developer relations for AI agents** | 🌐 **[opencolin.com](https://opencolin.com)**
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -12,22 +12,45 @@
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Web3](https://img.shields.io/badge/-Web3-F16822?style=flat-square&logo=web3.js&logoColor=white)
 
-> Building at the intersection of AI agents and community. Founder of [@dablclub](https://dabl.club) — SF's builder community. Building [Tenki](https://tenki.cloud) agent sandboxes at [Luxor](https://luxor.tech). Ambassador Captain at [Omi](https://omi.me).
+> Twenty years of building networks: first wireless, then APIs, then developer communities, and now AI agents. I help developer platforms earn the builders they deserve.
+>
+> - **Founder, [Dabl Club](https://dablclub.com)**: the developer relations company. 87,000 builders, city clubs in 20+ countries.
+> - **Developer Relations, [Luxor Agent Cloud](https://luxor.ai)** (formerly Tenki): runners, sandboxes, compute and code review for coding agents. Shipped the Luxor MCP server and the Luxor Cookbook.
+> - **Developer Relations Engineer, [AISA](https://aisa.one)**: the resource and transaction network for AI agents.
+> - **Fellow, [Nebius](https://nebius.com)**: Token Factory and AI Cloud tooling.
+> - **Ambassador, [Massive](https://joinmassive.com)**: real-time web access for AI.
 
-## ⭐ Currently building
+## 📱 Live apps
 
-- 💻 **[luxcode](https://github.com/opencolin/luxcode)** — Run Claude Code, Codex or any of 26 coding agents in a Luxor sandbox, one command away. [luxcode.org](https://luxcode.org)
+- **[colin.chat](https://colin.chat)**: Tell it what you're building and it introduces you to the right person from my events
+- **[colinslist](https://colinslist.org)**: The Bay Area tech scene as a classifieds page: companies, investors, jobs, events, bounties and startup programs
+- **[colincode](https://colincode.org)**: One command creates or resumes a Luxor sandbox and drops you into your coding agent
+- **[Token Relay](https://tokenrelay.sh)**: Run Claude Code, Codex, OpenCode and Pi Code on the model and provider you choose
+- **[AgentCamp](https://agentcamp.dev)**: A real Linux machine in a browser tab, with the coding agents already installed
+- **[Bob](https://www.bob.chat)**: An AI coworker for Slack, Teams, iMessage and WhatsApp ([source](https://github.com/opencolin/openbob))
+- **[Build Week](https://buildweek.ai)**: A daily front page of every hackathon, demo night and pitch night in San Francisco
+- **[ship.builders](https://ship.builders)**: The Blue Angels, by yacht, during SF Tech Week
+- **[wassup.dog](https://wassup.dog)**: An open-source assistant in your iMessage thread that does chores on real websites
+- **[trigger.community](https://trigger.community)**: The Trigger.dev-themed AgentCamp, showing the runs behind every machine
+- **[Moltypass](https://moltypass.app)**: A local encrypted vault for your AI API keys
+- **[Superslide](https://superslide.fun)**: Drop in a PPTX, PDF or Keynote and get back an interactive web slideshow
+- **[airplay.dev](https://airplay.dev)**: Put anything on your smart TVs from Claude or Codex
+- **[GTA:BRC](https://burningman.chat)**: Ride round Black Rock City: sound camps, art cars, the Man and the Temple
+- **[The Free Credit Guy](https://freecreditguy.vercel.app)**: Weekly drops of real credits for the AI tools builders want to try
+- **[RevOps Agent Factory](https://revops-agent.vercel.app)**: Nine open-source RevOps agents that write to the CRM through one approved gateway
+- **[The Build Log](https://trigger.blog)**: How each of these apps was built on, or moved to, Trigger.dev with a coding agent
+
+## ⭐ Also building
+
 - 🥊 **[sandboxmaxxing](https://github.com/opencolin/sandboxmaxxing)** — Competing teams of AI coding agents in disposable cloud sandboxes — watch, steer, pick a winner. [sandboxmaxxing.com](https://sandboxmaxxing.com)
-- 📚 **[Tenki Cookbook](https://github.com/LuxorLabs/cookbook)** — Runnable examples for building on Tenki microVM sandboxes, every one verified in CI
+- 📚 **[Luxor Cookbook](https://github.com/LuxorLabs/cookbook)** — Runnable examples for building on Luxor microVM sandboxes, every one verified in CI
 - 🧬 **[darwin](https://github.com/opencolin/darwin)** — Self-improving, safety-governed agent harness on MongoDB Atlas. [darwin.voyage](https://darwin.voyage)
 - 🌙 **[kimi-relay](https://github.com/opencolin/kimi-relay)** — Run Kimi K3 in Claude Code, Codex, OpenCode and Pi on Nebius Token Factory (EU hosting)
-- 🚲 **[GTA:BRC](https://github.com/opencolin/gta-brc)** — Top-down drive round Black Rock City with real sound-camp sets. [burningman.chat](https://burningman.chat)
-- 🔒 **[Moltypass](https://moltypass.app)** — Encrypted vault for AI API keys. Browser + terminal. Touch ID.
 - 🤞 **[ClawCamp](https://claw.camp)** — Global network of AI builder camps: workshops, demo days, hackathons
 
 ## 🚀 Projects
 
-### Tenki Sandboxes (Luxor)
+### Luxor Agent Cloud sandboxes (formerly Tenki)
 
 - 💻 **[luxcode](https://github.com/opencolin/luxcode)** - A coding agent in a Luxor sandbox, one command away: Claude Code, Codex or any of 26 agents in a box of its own. Close the laptop, pick it up from your phone. [luxcode.org](https://luxcode.org)
 - 🥊 **[sandboxmaxxing](https://github.com/opencolin/sandboxmaxxing)** - Run competing teams of AI coding agents in disposable cloud sandboxes — watch them live, steer mid-run, pick a winner, iterate. [sandboxmaxxing.com](https://sandboxmaxxing.com)
@@ -287,15 +310,18 @@ A 50-startup portfolio built on a single platform: every app gets a branded page
 
 ## What I’m Building
 
-- **Agent Sandboxes** - Disposable microVMs for coding agents, evals and RL rollouts with [Tenki](https://tenki.cloud) at Luxor
-- **AI Agent Infrastructure** - Making it easy to deploy and manage AI agents at scale with OpenClaw
-- **Community Platforms** - Building tools for IRL builder communities at Frontier Tower
-- **GPU Cloud Tooling** - Skills and deployment scripts for Nebius AI Cloud
+- **Agent sandboxes**: disposable microVMs for coding agents, evals and RL rollouts at [Luxor Agent Cloud](https://luxor.ai)
+- **The agent transaction layer**: one key for models, data APIs and skills at [AISA](https://aisa.one)
+- **GPU cloud tooling**: OpenClaw provider plugins, Claude Code skills and workshops for [Nebius](https://nebius.com)
+- **Developer communities**: city clubs, bootcamps, demo days and hackathons with [Dabl Club](https://dablclub.com)
 
 ## Connect
 
-[![X](https://img.shields.io/badge/-@dablclaw-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/dablclaw)
-[![LinkedIn](https://img.shields.io/badge/-Colin_Lowenburg-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/wifi)
+[![Website](https://img.shields.io/badge/-opencolin.com-B08D57?style=flat-square&logo=googlechrome&logoColor=white)](https://opencolin.com)
+[![X](https://img.shields.io/badge/-@opencolin-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/opencolin)
+[![LinkedIn](https://img.shields.io/badge/-in%2Fwifi-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/wifi)
+[![Telegram](https://img.shields.io/badge/-@opencolin-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/opencolin)
+[![Intros](https://img.shields.io/badge/-colin.chat-6E56CF?style=flat-square&logoColor=white)](https://colin.chat)
 [![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/opencolin)
 
 ---
