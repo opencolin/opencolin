@@ -1,6 +1,6 @@
 # Hi, I'm Colin 👋
 
-📍 **San Francisco** | 🤖 **Developer relations for AI agents** | 🌐 **[opencolin.com](https://opencolin.com)**
+📍 **San Francisco** | 🤖 **DevRel · GTM · RevTech for AI agents** | 🌐 **[opencolin.com](https://opencolin.com)**
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -12,11 +12,11 @@
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Web3](https://img.shields.io/badge/-Web3-F16822?style=flat-square&logo=web3.js&logoColor=white)
 
-> Twenty years of building networks: first wireless, then APIs, then developer communities, and now AI agents. I help developer platforms earn the builders they deserve.
+> Twenty years of building networks: first wireless, then APIs, then developer communities, and now AI agents. I work across developer relations, go-to-market and revenue tech: I help developer platforms earn the builders they deserve, and turn that community into pipeline.
 >
 > - **Founder, [Dabl Club](https://dablclub.com)**: the developer relations company. 87,000 builders, city clubs in 20+ countries.
-> - **Developer Relations, [Luxor Agent Cloud](https://luxor.ai)** (formerly Tenki): runners, sandboxes, compute and code review for coding agents. Shipped the Luxor MCP server and the Luxor Cookbook.
 > - **Developer Relations Engineer, [AISA](https://aisa.one)**: the resource and transaction network for AI agents.
+> - **Developer Relations, [Luxor Agent Cloud](https://luxor.ai)** (formerly Tenki): runners, sandboxes, compute and code review for coding agents. Shipped the Luxor MCP server and the Luxor Cookbook.
 > - **Fellow, [Nebius](https://nebius.com)**: Token Factory and AI Cloud tooling.
 > - **Ambassador, [Massive](https://joinmassive.com)**: real-time web access for AI.
 
